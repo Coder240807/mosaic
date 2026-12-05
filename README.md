@@ -106,4 +106,4 @@ The API base URL is `https://caisaara.app`, configured in `lib/src/api_client.da
 ## Links
 
 - Website: [caisaara.app](https://caisaara.app/)
-- Author: Abhinav Pal
+- Authors: Vigya Verma & Shubham Prajapati
