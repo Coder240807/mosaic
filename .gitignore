@@ -1,0 +1,23 @@
+# Flutter and Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+coverage/
+
+# Android runner
+android/.gradle/
+android/local.properties
+android/app/google-services.json
+captures/
+
+# iOS runner
+ios/Flutter/.last_build_id
+
+# IDE and platform files
+.idea/
+*.iml
+.DS_Store
+hs_err_pid*.log
