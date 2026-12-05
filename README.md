@@ -93,7 +93,7 @@ flutter pub get
 flutter run
 ```
 
-### Android APK
+### Android APK Release 
 
 ```bash
 flutter build apk --debug
